@@ -1,0 +1,6 @@
+let a = 5;
+let b = 3;
+
+console.log(a - b);
+console.log((2*a) + (3*b));
+console.log(a * b);
